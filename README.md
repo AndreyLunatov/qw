@@ -195,7 +195,7 @@ if (Vector3.Distance(transform.position, player.position) <= viewRadius)
 
 ## 📁 Структура проекта
 
-
+<pre>
 Survival-Shooter/
 ├── Assets/
 │   ├── Animations/               # Анимации ходьбы, атаки, телепортации
@@ -229,6 +229,7 @@ Survival-Shooter/
 │           ├── PlayerController.cs       # Управление персонажем
 │           └── PlayerHealth.cs           # Здоровье и получение урона
 └── README.md
+</pre>
 
 
 
